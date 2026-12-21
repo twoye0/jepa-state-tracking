@@ -2,6 +2,7 @@
 
 <p align="center">
   Yeyeong Lee<br>
+  VGILab, Seoul National University<br>
   Undergraduate research project · Nov 2026
 </p>
 
